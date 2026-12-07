@@ -22,3 +22,4 @@ Investigated failed ride orders for Gett (UK) to identify root causes and peak f
 - **Portfolio:** [youssefashraf1111.github.io](https://youssefashraf1111.github.io)
 - **LinkedIn:** [Youssef Ashraf](https://www.linkedin.com/in/youssef-ashraf-data/)
 - **Email:** [youssef.ashraaf1@gmail.com](mailto:youssef.ashraaf1@gmail.com)
+- **Whatsapp:** [@youssefashraf111111](@youssefashraf111111)
