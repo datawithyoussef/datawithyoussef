@@ -21,6 +21,9 @@ Investigated failed ride orders for Gett (UK) to identify root causes and peak f
 ### 4. [Indian E-Commerce Sales & Customer Analytics](https://github.com/datawithyoussef/Indian-E-Commerce-Sales-Customer-Analytics)
 Audited and cleaned **250,000** orders, **40,000** customers and **2,000** products in SQL Server, then built a three-page Power BI dashboard. Found that **₹602.5M** of gross sales was cancelled or returned, and that Platinum customers account for **93.96%** of delivered spend.
 
+### 5. [Customer Churn Analysis — Power BI](https://github.com/datawithyoussef/Customer-Churn-Analysis-Power-BI)
+Built a five-page Power BI dashboard on **6,687** telecom customers, of whom **1,796** churned, a **26.86%** rate worth **$66,094** in lost monthly revenue. Competitors were the top churn reason at **45.51%**, and month-to-month customers churned at **46.29%** against **2.78%** on two-year contracts. Includes a full PDF report.
+
 ## Connect With Me
 - **Portfolio:** [datawithyoussef.github.io](https://datawithyoussef.github.io/)
 - **LinkedIn:** [Youssef Ashraf](https://www.linkedin.com/in/youssef-ashraf-data/)
