@@ -18,6 +18,9 @@ Analyzed **19,158** data science learners to uncover factors behind job-change r
 ### 3. [Gett Failed Orders Analysis](https://github.com/datawithyoussef/Gett-Failed-Orders-Analysis)
 Investigated failed ride orders for Gett (UK) to identify root causes and peak failure patterns, translating the findings into practical operational recommendations.
 
+### 4. [Indian E-Commerce Sales & Customer Analytics](https://github.com/datawithyoussef/Indian-E-Commerce-Sales-Customer-Analytics)
+Audited and cleaned **250,000** orders, **40,000** customers and **2,000** products in SQL Server, then built a three-page Power BI dashboard. Found that **₹602.5M** of gross sales was cancelled or returned, and that Platinum customers account for **93.96%** of delivered spend.
+
 ## Connect With Me
 - **Portfolio:** [datawithyoussef.github.io](https://datawithyoussef.github.io/)
 - **LinkedIn:** [Youssef Ashraf](https://www.linkedin.com/in/youssef-ashraf-data/)
