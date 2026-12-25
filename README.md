@@ -24,6 +24,9 @@ Audited and cleaned **250,000** orders, **40,000** customers and **2,000** produ
 ### 5. [Diagnostic Subscription Churn Audit — Telecom Dataset](https://github.com/datawithyoussef/Customer-Churn-Analysis-Power-BI)
 Built a five-page Power BI dashboard on **6,687** telecom customers, of whom **1,796** churned, a **26.86%** rate worth **$66,094** in lost monthly revenue. Competitors were the top churn reason at **45.51%**, and month-to-month customers churned at **46.29%** against **2.78%** on two-year contracts. Includes a full PDF report.
 
+### 6. [Bahrain Imports Automation](https://github.com/datawithyoussef/Bahrain-Imports-Automation)
+Built a one-click Excel + VBA workflow that consolidates **10** monthly Bahrain import CSVs into **228,832** records worth **4,004,723,010 BHD**, with a quote-aware CSV reader, header and duplicate checks, a charted summary sheet and a PDF export. A plain comma split would have understated the total by about **1.38 billion BHD**.
+
 ## Connect With Me
 - **Portfolio:** [datawithyoussef.github.io](https://datawithyoussef.github.io/)
 - **LinkedIn:** [Youssef Ashraf](https://www.linkedin.com/in/youssef-ashraf-data/)
